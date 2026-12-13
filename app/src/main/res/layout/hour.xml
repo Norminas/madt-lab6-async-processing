@@ -1,0 +1,4 @@
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Body" android:layout_width="wrap_content" android:gravity="center"
+    android:layout_height="wrap_content" android:background="@drawable/hour_card"
+    android:minWidth="78dp" android:layout_marginEnd="6dp" android:padding="8dp" android:textSize="14sp"/>

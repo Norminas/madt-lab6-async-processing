@@ -1,0 +1,38 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="vertical" android:padding="24dp">
+            <ImageView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:adjustViewBounds="true" android:maxHeight="156dp"
+                android:importantForAccessibility="no" android:src="@drawable/landscape"/>
+            <TextView style="@style/Body.Heading" android:textSize="30sp"
+                android:layout_marginTop="20dp" android:text="@string/app_name"/>
+            <TextView android:id="@+id/intro" style="@style/Body"
+                android:layout_marginTop="4dp" android:text="@string/intro"/>
+            <com.google.android.material.textfield.TextInputLayout style="@style/Field"
+                android:layout_marginTop="20dp" android:hint="@string/email">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/email"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="textEmailAddress" android:autofillHints="emailAddress"
+                    android:imeOptions="actionNext" android:maxLines="1"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout style="@style/Field"
+                android:layout_marginTop="10dp" android:hint="@string/password" app:endIconMode="password_toggle">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/password"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="textPassword" android:autofillHints="password"
+                    android:imeOptions="actionDone" android:saveEnabled="false" android:maxLines="1"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <TextView style="@style/Body.Error" android:id="@+id/login_error" android:layout_marginTop="12dp"/>
+            <ProgressBar android:id="@+id/auth_progress" android:layout_width="match_parent"
+                android:layout_height="wrap_content" style="?android:attr/progressBarStyleHorizontal"
+                android:indeterminate="true" android:visibility="gone" android:layout_marginTop="8dp"/>
+            <Button android:id="@+id/submit" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="58dp" android:text="@string/sign_in"
+                android:layout_marginTop="14dp" android:textSize="16sp" app:cornerRadius="14dp"/>
+            <Button style="@style/Action" android:id="@+id/change_mode"
+                android:layout_width="match_parent" android:text="@string/register"/>
+    </LinearLayout>
+</ScrollView>
